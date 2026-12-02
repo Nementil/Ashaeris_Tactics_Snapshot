@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e0eafe7ce114b342920ac4892cba1fb, type: 3}
+  m_Name: Character_Enemy
+  m_EditorClassIdentifier: 
+  characterPrefab: {fileID: 2160990434871987881, guid: 7f54724742113ba4eb383ed9a96da023, type: 3}
+  characterName: Enemy
+  team: 2
+  tilePosition: {x: 5, y: 7, z: 0}
+  vignette: {fileID: 21300000, guid: f38accc26f346594da195885345c33ca, type: 3}
+  characterLevel: 0
+  characterXP: 0
+  characterMovementPoint: 3
+  characterActionPoint: 3
+  characterHpMax: 20
+  characterActionList:
+  - {fileID: 11400000, guid: fd73c1b65dbe98e49b472cff968d5639, type: 2}
+  - {fileID: 11400000, guid: 0fd06f220b87bfb4e87d8d99a453efd5, type: 2}
+  characterCurrentAction: {fileID: 11400000, guid: fd73c1b65dbe98e49b472cff968d5639, type: 2}
+  characterClass: {fileID: 11400000, guid: 4cc9fa916fc420040836c84b85a6b308, type: 2}

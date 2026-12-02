@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f0f79e4fa8104f43907562981ffde93, type: 3}
+  m_Name: Action_Basic
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actionName: Attack Test
+  sprite: {fileID: 0}
+  actionPrefab: {fileID: 1976014488594992, guid: c1847f4d8020cc446867a8f87b39835a, type: 3}
+  so_actionBehavior: {fileID: 11400000, guid: 4a7be4277069f6f41a5a89e297fd42d7, type: 2}
+  damageType: 1
+  actionPointCost: 3
+  actionDamage: 6
+  actionRange: 5
+  actionCD: 0
+  actionShape:
+  - 020
+  - 212
+  - 020
+  isSelfTargetable: 0

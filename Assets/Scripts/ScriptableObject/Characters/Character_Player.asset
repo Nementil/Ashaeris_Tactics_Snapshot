@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e0eafe7ce114b342920ac4892cba1fb, type: 3}
+  m_Name: Character_Player
+  m_EditorClassIdentifier: 
+  characterPrefab: {fileID: 2160990434871987881, guid: 25ba8543595696248a9e4c4f09d9b483, type: 3}
+  characterName: Player
+  team: 1
+  tilePosition: {x: -1, y: 9, z: 0}
+  vignette: {fileID: 21300000, guid: ac14ba0b1db2e68418ed688a4320aab3, type: 3}
+  characterLevel: 0
+  characterXP: 0
+  characterMovementPoint: 3
+  characterActionPoint: 3
+  characterHpMax: 20
+  characterActionList:
+  - {fileID: 11400000, guid: fd73c1b65dbe98e49b472cff968d5639, type: 2}
+  - {fileID: 11400000, guid: 8cc27d000e84ae8419d4ec4e680a46d0, type: 2}
+  - {fileID: 11400000, guid: 6d06669cf744a8546a14fb59c1094390, type: 2}
+  characterCurrentAction: {fileID: 11400000, guid: fd73c1b65dbe98e49b472cff968d5639, type: 2}
+  characterClass: {fileID: 11400000, guid: f04e8a813123ffa43bb046cc34239bea, type: 2}

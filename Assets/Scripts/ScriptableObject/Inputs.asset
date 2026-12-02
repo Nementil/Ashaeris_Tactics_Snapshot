@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 743313b6060b2dd4e9396f1b2202a438, type: 3}
+  m_Name: Inputs
+  m_EditorClassIdentifier: 
+  clickLeft: 0
+  cliclRight: 0
+  mousePos: {x: -136, y: 528.5}
+  test: 0

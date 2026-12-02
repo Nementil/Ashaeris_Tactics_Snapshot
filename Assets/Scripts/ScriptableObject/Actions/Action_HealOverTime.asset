@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f0f79e4fa8104f43907562981ffde93, type: 3}
+  m_Name: Action_HealOverTime
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actionName: Heal Over Time
+  sprite: {fileID: 0}
+  actionPrefab: {fileID: 1261555563981962, guid: 2d5f36a657fe67742af6a07a814360ab, type: 3}
+  so_actionBehavior: {fileID: 11400000, guid: db50b0132bf601c4dbf7b39166a34b21, type: 2}
+  damageType: 2
+  actionPointCost: 1
+  actionDamage: -5
+  actionRange: 4
+  actionCD: 2
+  actionShape:
+  - 222
+  - 212
+  - 222
+  isSelfTargetable: 1
